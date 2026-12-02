@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/cordoba/acts",
+ "path": "argentina/cordoba/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Legislatura de la Provincia de Córdoba (legislaturacba.gob.ar)",
+ "name": "Córdoba",
+ "code": "AR-X",
+ "language": "es",
+ "coverage": "1 acts, 1 dated versions from 2001-12-10 to 2001-12-10; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2001-12-10",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Legislatura de la Provincia de Córdoba (legislaturacba.gob.ar).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
